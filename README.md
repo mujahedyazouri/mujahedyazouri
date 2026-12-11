@@ -1,16 +1,40 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Mujahed 👋</h1>
+<p align="center"><b>Medical doctor turned AI automation builder</b><br>
+I build AI agents, n8n workflows and content systems that run a business's busywork on autopilot.</p>
 
-<!--
-**mujahedyazouri/mujahedyazouri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://mujahedyazouri.com"><img src="https://img.shields.io/badge/Website-mujahedyazouri.com-0B1F3A?style=for-the-badge"></a>
+  <a href="https://mujahedyazouri.com/#chat"><img src="https://img.shields.io/badge/Chat_with_my_AI_assistant-24%2F7-E3A857?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/mujahed-yazouri"><img src="https://img.shields.io/badge/LinkedIn-Mujahed_Yazouri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I build
+
+- **AI agents** that answer clients, qualify leads and collect project briefs, in any language
+- **n8n workflows** that connect the tools a business already uses, end to end
+- **Content on autopilot**: scripts, AI video, captions, scheduling and publishing across 6 platforms
+- **Multi-agent systems**: several agents working as one team, each with its own job
+
+### Running in production right now
+
+| System | What it does |
+|---|---|
+| Inward Shift publishing pipeline | Produces and publishes AI short films and daily Stoic reels to YouTube, Instagram, Facebook, Threads, X and Bluesky |
+| Comment assistant | Replies to channel comments automatically, in English |
+| Website AI assistant | Talks to visitors on [mujahedyazouri.com](https://mujahedyazouri.com/#chat) and turns conversations into project briefs |
+| Client social media | Scheduled posting for a healthy-food brand in Jordan |
+
+### Tools
+
+`n8n` · `OpenAI / Claude` · `AI video (Kling, Higgsfield)` · `Meta Business Suite` · `Metricool` · `Cloudflare` · `JavaScript` · `Python`
+
+### My AI films
+
+🎬 [THE PATTERN](https://youtu.be/XtDMEVoL9i0) · [THE AWAKENING](https://youtu.be/21ZOm7zjQYs) — on [@INWARD_SHIFT](https://www.youtube.com/@INWARD_SHIFT)
+
+---
+
+<p align="center">📩 <a href="mailto:contact@mujahedyazouri.com">contact@mujahedyazouri.com</a> · 🔗 <a href="https://mujahedyazouri.com/links">All links</a><br>
+Arabic · English · Russian · Based in Amman, Jordan</p>
