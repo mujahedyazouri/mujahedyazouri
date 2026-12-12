@@ -50,16 +50,16 @@ Each repository explains the problem, how the system works (with a diagram) and 
 |---|---|
 | [WhatsApp AI Sales Agent](https://github.com/mujahedyazouri/whatsapp-ai-sales-agent) | WhatsApp AI agent that answers product questions, qualifies leads and books orders in Arabic & English |
 | [Clinic Appointment AI Assistant](https://github.com/mujahedyazouri/clinic-appointment-ai-assistant) | AI receptionist for clinics — bookings, reminders and FAQs, with medical questions always routed to staff |
-| [E-commerce Order Support Bot](https://github.com/mujahedyazouri/ecommerce-order-support-bot) | order-status, returns and product-question bot for online stores (Shopify / WooCommerce), Arabic & English |
-| [Invoice & Receipt Extraction](https://github.com/mujahedyazouri/invoice-receipt-extraction) | reads invoices and receipts (PDF/photo, Arabic & English) into clean spreadsheet rows |
-| [Weekly KPI Report Automation](https://github.com/mujahedyazouri/weekly-kpi-report-automation) | pulls numbers from your tools every week and sends a one-page report with what changed and why |
-| [Lead Scoring & CRM Automation](https://github.com/mujahedyazouri/lead-scoring-crm-automation) | captures leads from every channel, scores them and tells sales who to call first |
-| [YouTube SEO Metadata Agent](https://github.com/mujahedyazouri/youtube-seo-metadata-agent) | writes titles, descriptions, chapters and tags from the video itself, tuned for search |
-| [Arabic / English Support Assistant (RAG)](https://github.com/mujahedyazouri/arabic-customer-support-rag) | support assistant that answers only from your own documents, in Arabic and English, with sources |
-| [Real Estate Lead Qualifier](https://github.com/mujahedyazouri/real-estate-lead-qualifier) | qualifies property inquiries (budget, area, timing) and books viewings automatically |
-| [CV Screening Assistant](https://github.com/mujahedyazouri/cv-screening-assistant) | screens CVs against a job description and produces a fair, explained shortlist for a human to review |
-| [Restaurant Booking Assistant](https://github.com/mujahedyazouri/restaurant-booking-assistant) | table bookings, menu questions and order-ahead on WhatsApp and Instagram DMs |
-| [Long Video → Shorts Repurposer](https://github.com/mujahedyazouri/long-video-to-shorts-repurposer) | finds the best moments in a long video or podcast and cuts captioned vertical shorts |
+| [E-commerce Order Support Bot](https://github.com/mujahedyazouri/ecommerce-order-support-bot) | Order-status, returns and product-question bot for online stores (Shopify / WooCommerce), Arabic & English |
+| [Invoice & Receipt Extraction](https://github.com/mujahedyazouri/invoice-receipt-extraction) | Reads invoices and receipts (PDF/photo, Arabic & English) into clean spreadsheet rows |
+| [Weekly KPI Report Automation](https://github.com/mujahedyazouri/weekly-kpi-report-automation) | Pulls numbers from your tools every week and sends a one-page report with what changed and why |
+| [Lead Scoring & CRM Automation](https://github.com/mujahedyazouri/lead-scoring-crm-automation) | Captures leads from every channel, scores them and tells sales who to call first |
+| [YouTube SEO Metadata Agent](https://github.com/mujahedyazouri/youtube-seo-metadata-agent) | Writes titles, descriptions, chapters and tags from the video itself, tuned for search |
+| [Arabic / English Support Assistant (RAG)](https://github.com/mujahedyazouri/arabic-customer-support-rag) | Support assistant that answers only from your own documents, in Arabic and English, with sources |
+| [Real Estate Lead Qualifier](https://github.com/mujahedyazouri/real-estate-lead-qualifier) | Qualifies property inquiries (budget, area, timing) and books viewings automatically |
+| [CV Screening Assistant](https://github.com/mujahedyazouri/cv-screening-assistant) | Screens CVs against a job description and produces a fair, explained shortlist for a human to review |
+| [Restaurant Booking Assistant](https://github.com/mujahedyazouri/restaurant-booking-assistant) | Table bookings, menu questions and order-ahead on WhatsApp and Instagram DMs |
+| [Long Video → Shorts Repurposer](https://github.com/mujahedyazouri/long-video-to-shorts-repurposer) | Finds the best moments in a long video or podcast and cuts captioned vertical shorts |
 
 ### Tools
 
