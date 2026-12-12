@@ -26,6 +26,15 @@ I build AI agents, n8n workflows and content systems that run a business's busyw
 | Website AI assistant | Talks to visitors on [mujahedyazouri.com](https://mujahedyazouri.com/#chat) and turns conversations into project briefs |
 | Client social media | Scheduled posting for a healthy-food brand in Jordan |
 
+### Open source
+
+| Repo | What it is |
+|---|---|
+| [ai-film-finishing-pipeline](https://github.com/mujahedyazouri/ai-film-finishing-pipeline) | Python + ffmpeg tools I use to finish my AI films and reels: clip assembly, captions, bilingual overlays, music ducking, -14 LUFS delivery. Tested in CI. |
+| [social-autopublisher-n8n](https://github.com/mujahedyazouri/social-autopublisher-n8n) | n8n workflow that publishes one approved post to six platforms |
+| [ai-comment-replier-n8n](https://github.com/mujahedyazouri/ai-comment-replier-n8n) | AI agent that replies to channel comments |
+| [ai-lead-intake-assistant-n8n](https://github.com/mujahedyazouri/ai-lead-intake-assistant-n8n) | AI assistant that turns website chats into project briefs, in Arabic or English |
+
 ### Tools
 
 `n8n` · `OpenAI / Claude` · `AI video (Kling, Higgsfield)` · `Meta Business Suite` · `Metricool` · `Cloudflare` · `JavaScript` · `Python`
