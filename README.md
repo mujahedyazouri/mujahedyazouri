@@ -26,14 +26,40 @@ I build AI agents, n8n workflows and content systems that run a business's busyw
 | Website AI assistant | Talks to visitors on [mujahedyazouri.com](https://mujahedyazouri.com/#chat) and turns conversations into project briefs |
 | Client social media | Scheduled posting for a healthy-food brand in Jordan |
 
-### Open source
+### Showcase
 
-| Repo | What it is |
+Each repository explains the problem, how the system works (with a diagram) and who it's for. Production code, prompts and client logic stay private.
+
+**Systems I run** 🟢 / 🛠️
+
+| System | What it does |
 |---|---|
-| [ai-film-finishing-pipeline](https://github.com/mujahedyazouri/ai-film-finishing-pipeline) | Python + ffmpeg tools I use to finish my AI films and reels: clip assembly, captions, bilingual overlays, music ducking, -14 LUFS delivery. Tested in CI. |
-| [social-autopublisher-n8n](https://github.com/mujahedyazouri/social-autopublisher-n8n) | n8n workflow that publishes one approved post to six platforms |
-| [ai-comment-replier-n8n](https://github.com/mujahedyazouri/ai-comment-replier-n8n) | AI agent that replies to channel comments |
-| [ai-lead-intake-assistant-n8n](https://github.com/mujahedyazouri/ai-lead-intake-assistant-n8n) | AI assistant that turns website chats into project briefs, in Arabic or English |
+| [AI Client Intake Assistant](https://github.com/mujahedyazouri/ai-client-intake-assistant) | Multilingual AI assistant that turns website visitors into clear project briefs, 24/7 |
+| [Social Media Autopilot](https://github.com/mujahedyazouri/social-media-autopilot) | Approval-queue publishing system: one table, many platforms, zero copy-paste |
+| [AI Comment Manager](https://github.com/mujahedyazouri/ai-comment-manager) | AI community manager: reads new comments, replies in the commenter's language, flags crises and business leads |
+| [AI Film Production Pipeline](https://github.com/mujahedyazouri/ai-film-production-pipeline) | How I make cinematic AI short films: script → shot list → consistent characters → generation → finishing |
+| [Short-Form Video Factory](https://github.com/mujahedyazouri/short-form-video-factory) | Turns one film or quote into a week of vertical reels with captions, music and branding |
+| [AI Label Compliance Checker](https://github.com/mujahedyazouri/ai-label-compliance-checker) | Post-publish check that every AI-generated video carries the platform's AI label on YouTube, Facebook and Instagram |
+| [NEXORA — AI Operating System for Small Businesses](https://github.com/mujahedyazouri/nexora-ai-operating-system) | NEXORA: the idea of an AI operating system where agents run day-to-day business operations under human approval (vision & architecture) |
+| [Bilingual Kids Content Agents](https://github.com/mujahedyazouri/bilingual-kids-content-agents) | Agent pipeline for a bilingual (Arabic/English) kids' YouTube channel: story, safety review, voice, visuals (in development) |
+| [Multi-Platform Text Scheduler](https://github.com/mujahedyazouri/multi-platform-text-scheduler) | Keeps Threads, X, Bluesky and LinkedIn alive with a planned weekly calendar from one content source |
+
+**Solution blueprints** 🧩 (available as custom builds)
+
+| Blueprint | What it does |
+|---|---|
+| [WhatsApp AI Sales Agent](https://github.com/mujahedyazouri/whatsapp-ai-sales-agent) | WhatsApp AI agent that answers product questions, qualifies leads and books orders in Arabic & English |
+| [Clinic Appointment AI Assistant](https://github.com/mujahedyazouri/clinic-appointment-ai-assistant) | AI receptionist for clinics — bookings, reminders and FAQs, with medical questions always routed to staff |
+| [E-commerce Order Support Bot](https://github.com/mujahedyazouri/ecommerce-order-support-bot) | order-status, returns and product-question bot for online stores (Shopify / WooCommerce), Arabic & English |
+| [Invoice & Receipt Extraction](https://github.com/mujahedyazouri/invoice-receipt-extraction) | reads invoices and receipts (PDF/photo, Arabic & English) into clean spreadsheet rows |
+| [Weekly KPI Report Automation](https://github.com/mujahedyazouri/weekly-kpi-report-automation) | pulls numbers from your tools every week and sends a one-page report with what changed and why |
+| [Lead Scoring & CRM Automation](https://github.com/mujahedyazouri/lead-scoring-crm-automation) | captures leads from every channel, scores them and tells sales who to call first |
+| [YouTube SEO Metadata Agent](https://github.com/mujahedyazouri/youtube-seo-metadata-agent) | writes titles, descriptions, chapters and tags from the video itself, tuned for search |
+| [Arabic / English Support Assistant (RAG)](https://github.com/mujahedyazouri/arabic-customer-support-rag) | support assistant that answers only from your own documents, in Arabic and English, with sources |
+| [Real Estate Lead Qualifier](https://github.com/mujahedyazouri/real-estate-lead-qualifier) | qualifies property inquiries (budget, area, timing) and books viewings automatically |
+| [CV Screening Assistant](https://github.com/mujahedyazouri/cv-screening-assistant) | screens CVs against a job description and produces a fair, explained shortlist for a human to review |
+| [Restaurant Booking Assistant](https://github.com/mujahedyazouri/restaurant-booking-assistant) | table bookings, menu questions and order-ahead on WhatsApp and Instagram DMs |
+| [Long Video → Shorts Repurposer](https://github.com/mujahedyazouri/long-video-to-shorts-repurposer) | finds the best moments in a long video or podcast and cuts captioned vertical shorts |
 
 ### Tools
 
