@@ -6,6 +6,7 @@ I build AI agents, n8n workflows and content systems that run a business's busyw
   <a href="https://mujahedyazouri.com"><img src="https://img.shields.io/badge/Website-mujahedyazouri.com-0B1F3A?style=for-the-badge"></a>
   <a href="https://mujahedyazouri.com/#chat"><img src="https://img.shields.io/badge/Chat_with_my_AI_assistant-24%2F7-E3A857?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/mujahed-yazouri"><img src="https://img.shields.io/badge/LinkedIn-Mujahed_Yazouri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://community.n8n.io/u/mujahedyazouri"><img src="https://img.shields.io/badge/n8n_Community-mujahedyazouri-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"></a>
 </p>
 
 ---
