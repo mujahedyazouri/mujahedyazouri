@@ -66,6 +66,8 @@ Each repository explains the problem, how the system works (with a diagram) and 
 
 `n8n` · `OpenAI / Claude` · `AI video (Kling, Higgsfield)` · `Meta Business Suite` · `Metricool` · `Cloudflare` · `JavaScript` · `Python`
 
+New to n8n? [Try n8n Cloud](https://n8n.partnerlinks.io/y6xh5uy0xo05) (affiliate link: I'm an n8n Referral Partner)
+
 ### My AI films
 
 🎬 [THE PATTERN](https://youtu.be/XtDMEVoL9i0) · [THE AWAKENING](https://youtu.be/21ZOm7zjQYs) — on [@INWARD_SHIFT](https://www.youtube.com/@INWARD_SHIFT)
