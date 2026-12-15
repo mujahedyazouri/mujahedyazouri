@@ -68,6 +68,8 @@ Each repository explains the problem, how the system works (with a diagram) and 
 
 New to n8n? [Try n8n Cloud](https://n8n.partnerlinks.io/y6xh5uy0xo05) (affiliate link: I'm an n8n Referral Partner)
 
+Free n8n templates with step-by-step tutorials: [mujahedyazouri.com/n8n](https://mujahedyazouri.com/n8n/) (AI invoice extraction to Google Sheets, OpenAI model retirement checker)
+
 ### My AI films
 
 🎬 [THE PATTERN](https://youtu.be/XtDMEVoL9i0) · [THE AWAKENING](https://youtu.be/21ZOm7zjQYs) — on [@INWARD_SHIFT](https://www.youtube.com/@INWARD_SHIFT)
