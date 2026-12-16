@@ -70,6 +70,8 @@ New to n8n? [Try n8n Cloud](https://n8n.partnerlinks.io/y6xh5uy0xo05) (affiliate
 
 Free n8n templates with step-by-step tutorials: [mujahedyazouri.com/n8n](https://mujahedyazouri.com/n8n/) (AI invoice extraction to Google Sheets, OpenAI model retirement checker)
 
+New to Instagram DM automation? Free comment-to-DM guide with Arabic message templates: [mujahedyazouri.com/manychat](https://mujahedyazouri.com/manychat/) · [Try Manychat](https://manychat.partnerlinks.io/dbsoeofykh36) (affiliate link: I'm a Manychat partner)
+
 ### My AI films
 
 🎬 [THE PATTERN](https://youtu.be/XtDMEVoL9i0) · [THE AWAKENING](https://youtu.be/21ZOm7zjQYs) — on [@INWARD_SHIFT](https://www.youtube.com/@INWARD_SHIFT)
