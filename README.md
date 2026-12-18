@@ -53,6 +53,7 @@ Each repository explains the problem, how the system works (with a diagram) and 
 | [Clinic Appointment AI Assistant](https://github.com/mujahedyazouri/clinic-appointment-ai-assistant) | AI receptionist for clinics — bookings, reminders and FAQs, with medical questions always routed to staff |
 | [E-commerce Order Support Bot](https://github.com/mujahedyazouri/ecommerce-order-support-bot) | Order-status, returns and product-question bot for online stores (Shopify / WooCommerce), Arabic & English |
 | [Invoice & Receipt Extraction](https://github.com/mujahedyazouri/invoice-receipt-extraction) | Reads invoices and receipts (PDF/photo, Arabic & English) into clean spreadsheet rows |
+| [WhatsApp AI Assistant (official Cloud API)](https://github.com/mujahedyazouri/whatsapp-ai-assistant) | Answers customers on WhatsApp 24/7 in Arabic & English, takes orders and bookings, hands over to a human, on the official WhatsApp Cloud API |
 | [Weekly KPI Report Automation](https://github.com/mujahedyazouri/weekly-kpi-report-automation) | Pulls numbers from your tools every week and sends a one-page report with what changed and why |
 | [Lead Scoring & CRM Automation](https://github.com/mujahedyazouri/lead-scoring-crm-automation) | Captures leads from every channel, scores them and tells sales who to call first |
 | [YouTube SEO Metadata Agent](https://github.com/mujahedyazouri/youtube-seo-metadata-agent) | Writes titles, descriptions, chapters and tags from the video itself, tuned for search |
